@@ -3,7 +3,7 @@ function [CleanData] = DataCleaner(BadData)
     numRows = size(CleanData, 1);
 
     % ------------------------------------
-    % 0️⃣ FIRST: Fill NaNs from pre-filtering
+    % Fill NaNs from pre-filtering
     % ------------------------------------
     
     numParts = 7;           % food + paw1tip + paw1knuckle + paw2–paw5
@@ -39,7 +39,7 @@ function [CleanData] = DataCleaner(BadData)
     end
     
     % ------------------------------------
-    % 1️⃣ LIKELIHOOD FILTERING (for remaining low confidence points)
+    % LIKELIHOOD FILTERING
     % ------------------------------------
     % Replace very low likelihood points with previous good points
     for p = 0:numParts-1
@@ -96,7 +96,7 @@ function [CleanData] = DataCleaner(BadData)
     end
 
     % ------------------------------------
-    % 2️⃣ PRE-CLEAN: BLANK extreme outliers with interpolation
+    % PRE-CLEAN: BLANK extreme outliers with interpolation
     % ------------------------------------
     for p = 0:numParts-1
         baseCols = 2 + p * colsPerPart;
@@ -120,7 +120,7 @@ function [CleanData] = DataCleaner(BadData)
     end
 
     % ------------------------------------
-    % 3️⃣ Conservative spike filter (MAX 2 iterations)
+    % Spike filter (MAX 2 iterations)
     % ------------------------------------
     for col = coordCols
         if col <= size(CleanData, 2)
@@ -161,7 +161,7 @@ function [CleanData] = DataCleaner(BadData)
     end
 
     % ------------------------------------
-    % 4️⃣ Conservative 3D trajectory fix
+    % 3D trajectory fix
     % ------------------------------------
     for p = 0:numParts-1
         baseCols = 2 + p * colsPerPart;
@@ -195,7 +195,7 @@ function [CleanData] = DataCleaner(BadData)
     end
 
     % ------------------------------------
-    % 5️⃣ Remove exact duplicates (conservative)
+    % Remove exact duplicates
     % ------------------------------------
     for p = 0:numParts-1
         baseCols = 2 + p * colsPerPart;
@@ -211,7 +211,7 @@ function [CleanData] = DataCleaner(BadData)
     end
 
     % ------------------------------------
-    % 6️⃣ Final check: no remaining NaNs
+    % Final check
     % ------------------------------------
     for col = coordCols
         if col <= size(CleanData, 2)
