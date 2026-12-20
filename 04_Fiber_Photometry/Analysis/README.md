@@ -2,10 +2,6 @@
 
 This directory contains custom Python and MATLAB scripts for preparing and analyzing Purkinje-cell calcium activity in relation to eyeblink-conditioning performance.
 
-The scripts are associated with the manuscript:
-
-**MeCP2 is Necessary in Cerebellar Purkinje Cells for Precise Network Dynamics During Associative Motor Learning**
-
 ## 1. Scripts Included
 
 | Script | Description |
