@@ -1,9 +1,5 @@
 # Eyeblink Conditioning — Behavioral Analysis
 
-This directory contains custom MATLAB scripts used to analyze eyelid responses during delay and trace eyeblink conditioning experiments associated with the manuscript:
-
-**MeCP2 is Necessary in Cerebellar Purkinje Cells for Precise Network Dynamics During Associative Motor Learning**
-
 The scripts quantify conditioned-response (CR) percentage, eyelid closure amplitude, response latency, and learning-related changes across experimental sessions.
 
 ## 1. Software Requirements
