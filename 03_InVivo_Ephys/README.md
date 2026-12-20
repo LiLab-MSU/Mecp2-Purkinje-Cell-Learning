@@ -2,9 +2,6 @@
 
 This directory contains custom MATLAB scripts used for preprocessing in vivo extracellular recordings and analyzing cerebellar Purkinje-cell simple spikes (SmSpk) and complex spikes (CxSpk).
 
-The scripts are associated with the manuscript:
-
-**MeCP2 is Necessary in Cerebellar Purkinje Cells for Precise Network Dynamics During Associative Motor Learning**
 
 ## 1. Scripts Included
 
