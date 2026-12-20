@@ -2,10 +2,6 @@
 
 This directory contains custom Python scripts for analyzing treadmill locomotion, detecting movement bouts, aligning locomotion with experimental TTL events, and examining the relationship between locomotion and Purkinje-cell calcium activity.
 
-The scripts are associated with the manuscript:
-
-**MeCP2 is Necessary in Cerebellar Purkinje Cells for Precise Network Dynamics During Associative Motor Learning**
-
 ## 1. Scripts Included
 
 | Python Script | Description |
