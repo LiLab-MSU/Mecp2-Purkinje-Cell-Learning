@@ -1,9 +1,5 @@
 # Eyeblink Conditioning — Video Processing
 
-This directory contains custom MATLAB scripts for processing high-speed video recordings collected during delay and trace eyeblink conditioning experiments associated with the manuscript:
-
-**MeCP2 is Necessary in Cerebellar Purkinje Cells for Precise Network Dynamics During Associative Motor Learning**
-
 The processing pipeline extracts eyelid-response signals from grayscale AVI recordings, normalizes the signals, and saves the results as MATLAB `.mat` files for subsequent behavioral analysis.
 
 ## 1. Software Requirements
