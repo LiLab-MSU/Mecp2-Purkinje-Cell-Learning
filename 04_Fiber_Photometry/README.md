@@ -2,10 +2,6 @@
 
 This directory contains custom Python and MATLAB scripts for fiber photometry processing, locomotion analysis, and statistical evaluation of Purkinje-cell calcium activity during associative eyeblink conditioning.
 
-The scripts are associated with the manuscript:
-
-**MeCP2 is Necessary in Cerebellar Purkinje Cells for Precise Network Dynamics During Associative Motor Learning**
-
 ## 1. Overview
 
 The code is organized into three components:
