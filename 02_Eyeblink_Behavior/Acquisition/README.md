@@ -1,10 +1,6 @@
 
 # Eyeblink Conditioning — Acquisition
 
-This folder contains MATLAB scripts used for stimulus presentation and high-speed video acquisition during delay and trace eyeblink conditioning experiments associated with the manuscript:
-
-**MeCP2 is Necessary in Cerebellar Purkinje Cells for Precise Network Dynamics During Associative Motor Learning**
-
 ## Acquisition Scripts
 
 - `EBAOnline_main_v2_Delay.m` — Delay eyeblink conditioning.
